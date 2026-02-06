@@ -1,0 +1,23 @@
+*{
+    color:Blue;
+}
+
+h1{
+    color:pink;
+}
+
+button{
+    color:Red;
+}
+
+#HeadingOne {
+    color:Yellow;
+}
+
+#HeadingTwo {
+    color:Magenta;
+}
+
+.MyClass{
+    color: Orange;
+}

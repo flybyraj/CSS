@@ -1,0 +1,29 @@
+p{
+    text-align:center;
+}
+h1{
+    text-align:start;
+    text-decoration:underline;
+    text-decoration:overline;
+    text-decoration:Red wavy line-through;
+}
+
+#h2{
+    font-weight:100;
+    text-align:center;
+    font-size: 25px;
+}
+
+a{
+    text-decoration:none;
+}
+
+#one{
+    font-family:fantasy;
+    font-size:25px;
+    line-height:20px;
+    text-transform:capitalize;
+}
+#two{
+    font-family:cursive
+}

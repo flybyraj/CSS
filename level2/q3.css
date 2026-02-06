@@ -1,0 +1,32 @@
+#big{
+    height:320px;
+    width:110px;
+    border:5px;
+    Border-color:grey;
+    border-style:solid;
+    background-color:black;
+}
+
+#small1{
+    height:100px;
+    width:100px;
+    background-color:Red;
+    border-radius:50%;
+    margin-left:5px;
+    margin-top:10px;
+}
+
+#small2{
+    height:100px;
+    width:100px;
+    background-color:yellow;
+    border-radius:50%;
+    margin-left:5px;
+}
+#small3{
+    height:100px;
+    width:100px;
+    background-color:green;
+    Border-radius:50%;
+    margin-left:5px;
+}

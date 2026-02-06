@@ -1,0 +1,15 @@
+div{
+    height:100px;
+    width:100px;
+    background-color:Brown;
+    border:8px Double Blue;
+    text-align:start;
+    border-radius:50%;
+    /* padding-left:25px;
+    padding-bottom:25px; */
+    /* padding:25px; */
+
+    padding: 20px 25px 30px 32px;
+
+    margin:25px;
+}

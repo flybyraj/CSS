@@ -1,0 +1,55 @@
+header{
+    background-color:black;
+    height:60px;
+}
+
+a{
+    text-decoration:none;
+    margin-right:200px;
+    color:white;
+}
+
+ #logo{
+    color:Green;
+    font-size:25px;
+ }
+
+button{
+    background-color:green;
+}
+
+#content{
+    height:600px;
+}
+
+#div1 , #div2 , #div3{
+    display:inline-block;
+}
+
+#div1{
+    height:100px;
+    width:100px;
+    background-color:rgba(255,0,0,0.5);
+    border:8px dashed black;
+}
+
+#div2{
+    height:100px;
+    width:100px;
+    background-color:rgba(0,255,0,0.5);
+    border:8px solid black;
+}
+
+#div3{
+    height:100px;
+    width:100px;
+    background-color:rgba(0,0,255,0.5);
+    border:8px dotted black;
+}
+
+footer{
+    background-color:black;
+    color:white;
+    font-size:20px;
+    text-align:center;
+}
